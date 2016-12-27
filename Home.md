@@ -1,0 +1,1 @@
+A Windows Store (Windows Runtime) library that tracks multiple screen touches and converts them to normalized object or screen transformation requests.
